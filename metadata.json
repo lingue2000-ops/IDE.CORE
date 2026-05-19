@@ -1,0 +1,6 @@
+{
+  "name": "Web Playground",
+  "description": "A playground for HTML, JS, CSS, and Tailwind. Load exercises and examples from JSON files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
